@@ -1,0 +1,1 @@
+No external assets are required. The interface artwork is drawn with CSS, and sound effects are generated locally through the Web Audio API. These folders are reserved for optional future custom assets.
